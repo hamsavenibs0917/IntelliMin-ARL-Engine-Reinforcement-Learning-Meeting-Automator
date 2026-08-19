@@ -1,0 +1,22 @@
+# Git Ignore Policy for IntelliMin & ARL Engine
+
+# Secret Keys & Environment Files (CRITICAL: DO NOT COMMIT TO GITHUB)
+.env
+.streamlit/secrets.toml
+
+# Local Databases & Dynamic State
+intelliminutes.db
+*.sqlite3
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Temporary Files & Archives
+*.zip
+*.log
+.DS_Store
