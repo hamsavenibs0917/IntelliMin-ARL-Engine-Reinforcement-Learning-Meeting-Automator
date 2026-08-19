@@ -96,4 +96,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 Open `http://localhost:8501` in your web browser.
-Open in website deployed project `https://intellimin-arl-engine-reinforcement-learning-meeting-automator.streamlit.app/`
+
+Open in website deployed project
+```bash
+https://intellimin-arl-engine-reinforcement-learning-meeting-automator.streamlit.app/
+```
