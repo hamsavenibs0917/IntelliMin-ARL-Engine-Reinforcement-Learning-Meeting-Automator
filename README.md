@@ -101,3 +101,31 @@ Open in website deployed project
 ```bash
 https://intellimin-arl-engine-reinforcement-learning-meeting-automator.streamlit.app/
 ```
+
+
+Test
+Question / Inquiry
+```bash
+"What is our hard deadline for the first draft?"
+```
+Decision
+```bash
+"The team agreed to skip the daily sync on Fridays."
+```
+Action Item
+```bash
+"John to update the project timeline by tomorrow afternoon."
+```
+Discussion
+```bash
+"The client has not yet provided the necessary brand assets."
+```
+Risk / Issue
+```bash
+"The API documentation is incomplete, which might delay integration."
+```
+Casual Off-Topic
+```bash
+"I highly recommend that new coffee shop down the street."
+```
+
